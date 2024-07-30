@@ -17,7 +17,7 @@ Have fun! :)
 We can't have an image editing tutorial without an image, so pop in any image that you would like in the code 
 `imread`
 
-Here I am using this nice photo of Tim Henson.
+Here, I am using this nice photo of Tim Henson.
 
 <img src="https://github.com/xxratna/colourtint/blob/main/timhenson.jpg" width="350">
 
@@ -30,7 +30,11 @@ If you want to take it a little step further, let's take a look at the image his
 
 
 ### See image histogram
-The histogram basically tells you the intensity information of your image.
+The histogram basically tells you the intensity information of your image using the function `imhist`. It lets you know if the intensity 
+
+For example, my photo has the intensity profile below
+
+<img src="https://github.com/xxratna/colourtint/blob/main/timhenson_hist.jpg" width="450">
 
 To help you set the right intensity adjustment, I compiled the table below:
 
