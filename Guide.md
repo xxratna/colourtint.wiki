@@ -4,6 +4,15 @@ In this wiki you will learn how to give colour tints, like the ones you can do o
 
 Have fun! :)
 
+## Table of contents
+1. [Load your image](##-Load-your-image)
+2. [Adjust image intensity and gamma](##Adjust-image-intensity-and-gamma)
+3. [Separate image into RGB layers](##Separate-image-into-RGB-layers)
+4. [Modify each RGB layer (adding the colour tint)](##Modify-each-rgb-layer-adding-the-colour-tint)
+5. [Modify HSV attributes](##Modify-HSV-attributes)
+6. [Sharpen image](##Sharpen-image)
+7. [Show image before and after](##Show-image-before-and-after)
+
 ## Load your image
 We can't have an image editing tutorial without an image, so pop in any image that you would like in the code 
 `imread`
@@ -31,3 +40,15 @@ To help you set the right intensity adjustment, I compiled the table below:
 | Bright-intensity dominant | |
 | Mid-intensity dominant | |
 | Dark-intensity dominant | |
+
+## Separate image into RGB layers
+
+## Modify each RGB layer (adding the colour tint)
+
+## Modify HSV attributes
+
+## Sharpen image
+
+## Show image before and after
+
+### Save image
