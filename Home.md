@@ -14,10 +14,10 @@ We can't have an image editing tutorial without an image, so pop in any image th
 Depending on the image that you use, the image intensity will differ. Thus, results will look different as well.
 To help you set the right intensity adjustment, I compiled the table below:
 
-| Image brightness | Range |
+| Image brightness type | Range |
 --- | ---
-| Bright | |
-| Mid | |
-| Dark | |
+| Bright-intensity dominant | |
+| Mid-intensity dominant | |
+| Dark-intensity dominant | |
 
 ## See image histogram
