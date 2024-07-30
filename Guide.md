@@ -19,8 +19,7 @@ We can't have an image editing tutorial without an image, so pop in any image th
 
 Here I am using this nice photo of Tim Henson.
 
-![](https://github.com/xxratna/colourtint/blob/main/timhenson.jpg?raw=true)
-
+<img src="https://github.com/xxratna/colourtint/blob/main/timhenson.jpg" width="350">
 
 ## Adjust image intensity and gamma
 Depending on the image that you use, the overall image intensity will differ. Thus, the end results will look different as well.
