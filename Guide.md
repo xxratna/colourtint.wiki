@@ -13,6 +13,11 @@ Have fun! :)
 6. [Sharpen image](#Sharpen-image)
 7. [Show image before and after](#Show-image-before-and-after)
 
+## Before you start
+
+You will need a working MATLAB application with the following toolboxes:
+* Image Processing and Computer Vision
+
 ## Load your image
 We can't have an image editing tutorial without an image, so pop in any image that you would like in the code 
 `imread`
