@@ -1,4 +1,4 @@
-# Welcome to the colourtint wiki!
+# Overview
 
 In this wiki you will learn how to give colour tints, like the ones you can do on photo editing apps, but in MATLAB. I will go through each step and explain to you some basics underlying the steps. Feel free to follow the steps first, then tweak the code to your liking to get the colour tint you desire.
 
@@ -11,8 +11,8 @@ Happy coding and have fun! :)
 3. [Separate image into RGB layers](#Separate-image-into-RGB-layers)
 4. [Modify each RGB layer (adding the colour tint)](#Modify-each-rgb-layer-adding-the-colour-tint)
 5. [Modify HSV attributes](#Modify-HSV-attributes)
-6. [Sharpen image](#Sharpen-image)
-7. [Show image before and after](#Show-image-before-and-after)
+6. [Sharpen image (optional)](#Sharpen-image-optional)
+7. [Result](#result)
 
 ## Before you start
 
@@ -20,8 +20,8 @@ You need any version of MATLAB with the Image Processing and Computer Vision too
 
 ## Load your image
 We can't have an image editing tutorial without an image, so pop in any image that you would like in the function
-`imread`.
-Then, display the image using `imshow`.
+`imread()`.
+Then, display the image using `imshow()`.
 
 Here, I am using this nice photo of Tim Henson.
 
@@ -29,14 +29,14 @@ Here, I am using this nice photo of Tim Henson.
 
 ## Adjust image intensity and gamma
 Depending on the image that you use, the overall image intensity will differ. Thus, the end results will look different as well.
-You can adjust the image intensity using the function `imadjust` on MATLAB. Visually, this adjusts the image contrast. If you have a well-contrasted image like mine, narrowing the intensity range can lower the contrast. On the contrary, increasing the intensity range can make the image more contrasted.
+You can adjust the image intensity using the function `imadjust()` on MATLAB. Visually, this adjusts the image contrast. If you have a well-contrasted image like mine, narrowing the intensity range can lower the contrast. On the contrary, increasing the intensity range can make the image more contrasted.
 Following the code is enough, but if the end results don't look great, I highly suggest that you tweak the code to obtain optimum results.
 
 If you want to take it a little step further, let's take a look at the image histogram.
 
 
 ### See image histogram
-The histogram basically tells you the intensity information of your image using the function `imhist`. It lets you know if the intensity 
+The histogram basically tells you the intensity information of your image using the function `imhist()`. It lets you know if the intensity 
 
 For example, my photo has the intensity profile below
 
@@ -60,12 +60,17 @@ The RGB layers are superimposed with each other to create the coloured image tha
 
 ## Modify each RGB layer (adding the colour tint)
 
+In this step, we modify the RGB layers by doing mathematical calculations on each layer. The output image, consisting of outputRed, outputGreen and outputBlue, is merged again at the end to obtain the modified image.
+
+
 ## Modify HSV attributes
 
-The image looks a little dull. Let's tweak the hue, saturation and value (HSV) attributes to create a lively image.
+The image looks a little dull. Let's tweak the hue, saturation and value (HSV) attributes to create a lively image. Hue refers to ___, saturation is the ____ and values are ____.
 
-## Sharpen image
+Here, we split the image again into HSV components. Firstly, we convert our RGB image into the HSV space using the function `rgb2hsv()`
 
-## Show image before and after
+## Sharpen image (optional)
+
+## Result
 
 ### Save image
