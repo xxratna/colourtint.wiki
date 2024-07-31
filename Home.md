@@ -1,6 +1,6 @@
 # Welcome to the colourtint wiki!
 
-In this wiki you will learn how to give colour tints, like the ones you can do on photo editing apps such as Instagram or Picsart, but in MATLAB. I will go through each step and explain to you the basics underlying the steps. Feel free to follow the steps first, then tweak the code to your liking to get the colour tint you desire.
+In this wiki you will learn how to give colour tints, like the ones you can do on photo editing apps, but in MATLAB. I will go through each step and explain to you some basics underlying the steps. Feel free to follow the steps first, then tweak the code to your liking to get the colour tint you desire.
 
 Happy coding and have fun! :)
 
