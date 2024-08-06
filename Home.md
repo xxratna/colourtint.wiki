@@ -2,7 +2,7 @@
 
 In this wiki you will learn how to give colour tints, like the ones you can do on photo editing apps, but in MATLAB. I will go through each step and explain to you some basics underlying the steps. Feel free to follow the steps first, then tweak the code to your liking to get the colour tint you desire.
 
-Happy coding and have fun! :)
+Happy coding and have fun!
 
 ## Table of contents
 0. [Before you start](#Before-you-start)
@@ -32,44 +32,28 @@ Depending on the image that you use, the overall image intensity will differ. Th
 You can adjust the image intensity using the function `imadjust()` on MATLAB. Visually, this adjusts the image contrast. If you have a well-contrasted image like mine, narrowing the intensity range can lower the contrast. On the contrary, increasing the intensity range can make the image more contrasted.
 Following the code is enough, but if the end results don't look great, I highly suggest that you tweak the code to obtain optimum results.
 
-If you want to take it a little step further, let's take a look at the image histogram.
-
-
-### See image histogram
-The histogram basically tells you the intensity information of your image using the function `imhist()`. It lets you know if the intensity 
-
-For example, my photo has the intensity profile below
-
-<img src="https://github.com/xxratna/colourtint/blob/main/timhenson_hist.jpg" width="450">
-
-To help you set the right intensity adjustment, I compiled the table below:
-
-| Initial image intensity | Desired image intensity | Input range | Output range |
---- | --- | --- | ---
-| High-intensity dominant (bright) | Balanced | | |
-| Mid-intensity dominant | Darker | | |
-| Mid-intensity dominant | Brighter| | |
-| Low-intensity dominant (dark) | Balanced | | |
-
+If you want to take it a little step further, you can generate the image histogram and personalise according to the image intensity.
 
 ## Separate image into RGB layers
 
 The image you see on your screen consists of three colour layers: red, green, and blue. Hence, RGB.
 
-The RGB layers are superimposed with each other to create the coloured image that we see. To create the colour tint, we want to tweak each colour layer using mathematics. To do that, we firstly need to separate the image into their respective R, G, and B layers. 
+The RGB layers are stacked with each other to create the coloured image that we see. To give the image some colour tint, we tweak each colour layer using mathematical operations. Before we do that, the image should be separated into their respective R, G, and B layers. 
 
 ## Modify each RGB layer (adding the colour tint)
 
-In this step, we modify the RGB layers by doing mathematical calculations on each layer. The output image, consisting of outputRed, outputGreen and outputBlue, is merged again at the end to obtain the modified image.
+In this step, we modify the RGB layers by doing mathematical operations on each layer. These operations will alter the outcome of the image. The output image, consisting of outputRed, outputGreen and outputBlue, is merged again at the end to obtain the modified image.
 
 
 ## Modify HSV attributes
 
-The image looks a little dull. Let's tweak the hue, saturation and value (HSV) attributes to create a lively image. Hue refers to ___, saturation is the ____ and values are ____.
+The image looks a little dull. We can tweak the hue, saturation and value (HSV) attributes to create a more lively image. Hue refers to ___, saturation is the ____ and values are ____.
 
 Here, we split the image again into HSV components. Firstly, we convert our RGB image into the HSV space using the function `rgb2hsv()`
 
 ## Sharpen image (optional)
+
+This is an optional step, but it gives a nice finishing touch. 
 
 ## Result
 
