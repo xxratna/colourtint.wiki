@@ -47,9 +47,9 @@ In this step, we modify the RGB layers by doing mathematical operations on each 
 
 ## Modify HSV attributes
 
-The image looks a little dull. We can tweak the hue, saturation and value (HSV) attributes to create a more lively image. Hue refers to ___, saturation is the ____ and values are ____.
+The image looks a little dull. We can tweak the hue, saturation and value (HSV) attributes to create a more lively image. Hue refers to the colour of the image, saturation is how intense the colour looks and values are the light/dark spectrum of the image.
 
-Here, we split the image again into HSV components. Firstly, we convert our RGB image into the HSV space using the function `rgb2hsv()`
+Here, we split the image again into HSV components. Firstly, we convert our RGB image into the HSV space using the function `rgb2hsv()`. Then, with mathematical operations, we alter modify the HSV components to alter the look of the image.
 
 ## Sharpen image (optional)
 
