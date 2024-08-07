@@ -25,7 +25,7 @@ Happy coding and have fun!
 You need the following items to do this tutorial:
 *  MATLAB (any version)
 *  Image Processing and Computer Vision toolbox
-*  image in `
+*  the image you want to use
 
 ## Load your image
 Prepare the image you want to use, then copy that to the same directory you save your code. Load any image that you would like to use in the function `imread`. Then, display the image using `imshow`.
