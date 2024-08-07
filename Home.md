@@ -41,7 +41,7 @@ imshow(im)
   <img src="https://github.com/xxratna/colourtint/blob/main/timhenson.jpg" width="250" />
 </p>
 
-Here, I am using this nice photo of Polyphia guitarist Tim Henson.
+Here, I am using this photo of Polyphia guitarist Tim Henson.
 
 ## Adjust image intensity and gamma
 Depending on the image that you use, the overall image intensity will differ. Thus, the end results will look different as well.
@@ -64,7 +64,7 @@ If you want to take it a little step further, you can generate the image histogr
 
 The image you see on your screen consists of three colour layers: red, green, and blue. Hence, RGB.
 
-The RGB layers are stacked with each other to create the coloured image that we see. To give the image some colour tint, we tweak each colour layer using mathematical operations. Before we do that, the image should be separated into their respective R, G, and B layers. 
+The RGB layers are stacked with each other to create the coloured image that we see. To give the image some colour tint, we tweak the colour by doing mathematical operations on each layer. Before we do that, the image should be separated into their respective R, G, and B layers. 
 
 ```
 imdbl = double(imbright); 
@@ -111,9 +111,12 @@ imshow(imsharp)
 ```
 
 ## Result
+That's it, you have successfully done a colour tint on your image.
 <p align="center">
   <img src="https://github.com/xxratna/colourtint/blob/main/timhenson_colourtint.jpg" width="300"/>
 </p>
 
-
-### Save image
+To save the image, we export it to a ".jpg" file with `imwrite()`.
+```
+imwrite(imsharp,'timhenson_colourtint.jpg');
+```
