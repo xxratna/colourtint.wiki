@@ -2,6 +2,12 @@
 
 In this wiki you will learn how to give colour tints, like the ones you can do on photo editing apps, but in MATLAB. I will go through each step and explain to you some basics underlying the steps. Feel free to follow the steps first, then tweak the code to your liking to get the colour tint you desire.
 
+I will show you how to go from the original image on the left to the colour-tinted image on the right.
+
+<p align="center">
+  <img src="https://github.com/xxratna/colourtint/blob/main/colourtint_final_crop.png" />
+</p>
+
 Happy coding and have fun!
 
 ## Table of contents
@@ -16,21 +22,41 @@ Happy coding and have fun!
 
 ## Before you start
 
-You need any version of MATLAB with the Image Processing and Computer Vision toolbox.
+You need the following items to do this tutorial:
+*  MATLAB (any version)
+*  Image Processing and Computer Vision toolbox
+*  image in `
 
 ## Load your image
-We can't have an image editing tutorial without an image, so pop in any image that you would like in the function
-`imread()`.
+Prepare the image you want to use, then copy that to the same directory you save your code.
+Load any image that you would like to use in the function `imread()`.
 Then, display the image using `imshow()`.
 
-Here, I am using this nice photo of Tim Henson.
+```
+im = imread('timhenson.jpg');
+imshow(im)
+```
 
-<img src="https://github.com/xxratna/colourtint/blob/main/timhenson.jpg" width="350">
+<p align="center">
+  <img src="https://github.com/xxratna/colourtint/blob/main/timhenson.jpg" width="250" />
+</p>
+
+Here, I am using this nice photo of Polyphia guitarist Tim Henson.
 
 ## Adjust image intensity and gamma
 Depending on the image that you use, the overall image intensity will differ. Thus, the end results will look different as well.
-You can adjust the image intensity using the function `imadjust()` on MATLAB. Visually, this adjusts the image contrast. If you have a well-contrasted image like mine, narrowing the intensity range can lower the contrast. On the contrary, increasing the intensity range can make the image more contrasted.
-Following the code is enough, but if the end results don't look great, I highly suggest that you tweak the code to obtain optimum results.
+You can adjust the image intensity using the function `imadjust()`. Visually, this adjusts the image contrast. If you have a well-contrasted image like my example image, narrowing the intensity range can lower the contrast, while widening the range can make the image more contrasted.
+
+```
+imbright = imadjust(im,[], [0.1 0.8], [1.45]);
+imshow(imbright)
+```
+
+<p align="center">
+  <img src="https://github.com/xxratna/colourtint/blob/main/colourtint_intensityadjust.png" width="300"/>
+</p>
+
+**Tip:** To monitor the changes, always use `imshow` after every modification to the image.
 
 If you want to take it a little step further, you can generate the image histogram and personalise according to the image intensity.
 
@@ -40,9 +66,24 @@ The image you see on your screen consists of three colour layers: red, green, an
 
 The RGB layers are stacked with each other to create the coloured image that we see. To give the image some colour tint, we tweak each colour layer using mathematical operations. Before we do that, the image should be separated into their respective R, G, and B layers. 
 
+```
+imdbl = double(imbright); 
+inputRed = imdbl(:,:,1); 
+inputGreen = imdbl(:,:,2);
+inputBlue = imdbl(:,:,3);
+```
+
 ## Modify each RGB layer (adding the colour tint)
 
 In this step, we modify the RGB layers by doing mathematical operations on each layer. These operations will alter the outcome of the image. The output image, consisting of outputRed, outputGreen and outputBlue, is merged again at the end to obtain the modified image.
+
+```
+outputRed = inputRed + (inputRed*11/100)+ (inputBlue * 12/100) ;
+outputGreen = inputGreen + (inputGreen*14/100) + (inputBlue*23/100);
+outputBlue = inputBlue + (inputBlue*10/100)+(inputGreen*7/100) + (inputRed * 29/100);
+outmain = uint8(cat(3, outputRed, outputGreen, outputBlue));
+imshow(outmain)
+```
 
 
 ## Modify HSV attributes
@@ -51,10 +92,28 @@ The image looks a little dull. We can tweak the hue, saturation and value (HSV) 
 
 Here, we split the image again into HSV components. Firstly, we convert our RGB image into the HSV space using the function `rgb2hsv()`. Then, with mathematical operations, we alter modify the HSV components to alter the look of the image.
 
+```
+HSV = rgb2hsv(outmain);  %# Convert the image to HSV space
+HSV(:,:,1) = HSV(:,:,1)*0.99;   % hue
+HSV(:,:,2) = HSV(:,:,2)*1.65;   % saturation
+HSV(:,:,3) = HSV(:,:,3)*1.15;   % value
+imrgb = hsv2rgb(HSV);  %# Convert the image back to RGB space
+imshow(imrgb)
+```
+
 ## Sharpen image (optional)
 
 This is an optional step, but it gives a nice finishing touch. 
 
+```
+imsharp = imsharpen(imrgb,'Radius',0.4,'Amount',0.5);
+imshow(imsharp)
+```
+
 ## Result
+<p align="center">
+  <img src="https://github.com/xxratna/colourtint/blob/main/timhenson_colourtint.jpg" width="300"/>
+</p>
+
 
 ### Save image
