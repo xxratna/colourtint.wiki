@@ -1,6 +1,6 @@
 # Overview
 
-In this wiki, you will learn how to give colour tints (or colour filters) in MATLAB. I will go through each step and explain to you some basics underlying the steps. Feel free to follow the steps first, then tweak the code to your liking to get the results you desire.
+In this wiki, you will learn how to give colour tints (or colour filters) in MATLAB. I will go through each step and explain to you some basics underlying the steps. Feel free to follow the steps first, then tweak the code to your liking to get the results you desire. You can find the script [here](https://github.com/xxratna/colourtint/blob/main/colourtint_matlab.m).
 
 I will show you how to go from the original image on the left to the colour-tinted image on the right.
 
