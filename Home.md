@@ -84,7 +84,9 @@ outputBlue = inputBlue + (inputBlue*10/100)+(inputGreen*7/100) + (inputRed * 29/
 outmain = uint8(cat(3, outputRed, outputGreen, outputBlue));
 imshow(outmain)
 ```
-
+<p align="center">
+  <img src="https://github.com/xxratna/colourtint/blob/main/colourtint_RGBmodified.png" />
+</p>
 
 ## Modify HSV attributes
 
@@ -101,6 +103,10 @@ imrgb = hsv2rgb(HSV);  %# Convert the image back to RGB space
 imshow(imrgb)
 ```
 
+<p align="center">
+  <img src="https://github.com/xxratna/colourtint/blob/main/colourtint_HSV.png" />
+</p>
+
 ## Sharpen image (optional)
 
 This is an optional step, but it gives a nice finishing touch. 
@@ -109,6 +115,10 @@ This is an optional step, but it gives a nice finishing touch.
 imsharp = imsharpen(imrgb,'Radius',0.4,'Amount',0.5);
 imshow(imsharp)
 ```
+
+<p align="center">
+  <img src="https://github.com/xxratna/colourtint/blob/main/colourtint_sharpen.png" />
+</p>
 
 ## Result
 That's it, you have successfully done a colour tint on your image.
