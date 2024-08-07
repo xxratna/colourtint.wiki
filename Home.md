@@ -28,9 +28,7 @@ You need the following items to do this tutorial:
 *  image in `
 
 ## Load your image
-Prepare the image you want to use, then copy that to the same directory you save your code.
-Load any image that you would like to use in the function `imread()`.
-Then, display the image using `imshow()`.
+Prepare the image you want to use, then copy that to the same directory you save your code. Load any image that you would like to use in the function `imread`. Then, display the image using `imshow`.
 
 ```
 im = imread('timhenson.jpg');
@@ -45,7 +43,7 @@ Here, I am using this photo of Polyphia guitarist Tim Henson.
 
 ## Adjust image intensity and gamma
 Depending on the image that you use, the overall image intensity will differ. Thus, the end results will look different as well.
-You can adjust the image intensity using the function `imadjust()`. Visually, this adjusts the image contrast. If you have a well-contrasted image like my example image, narrowing the intensity range can lower the contrast, while widening the range can make the image more contrasted.
+You can adjust the image intensity using the function `imadjust`. Visually, this adjusts the image contrast. If you have a well-contrasted image like my example image, narrowing the intensity range can lower the contrast, while widening the range can make the image more contrasted.
 
 ```
 imbright = imadjust(im,[], [0.1 0.8], [1.45]);
@@ -85,14 +83,14 @@ outmain = uint8(cat(3, outputRed, outputGreen, outputBlue));
 imshow(outmain)
 ```
 <p align="center">
-  <img src="https://github.com/xxratna/colourtint/blob/main/colourtint_RGBmodified.png" />
+  <img src="https://github.com/xxratna/colourtint/blob/main/colourtint_RGBmodified.png" width="300"/>
 </p>
 
 ## Modify HSV attributes
 
 The image looks a little dull. We can tweak the hue, saturation and value (HSV) attributes to create a more lively image. Hue refers to the colour of the image, saturation is how intense the colour looks and values are the light/dark spectrum of the image.
 
-Here, we split the image again into HSV components. Firstly, we convert our RGB image into the HSV space using the function `rgb2hsv()`. Then, with mathematical operations, we alter modify the HSV components to alter the look of the image.
+Here, we split the image again into HSV components. We convert our RGB image into the HSV space using the function `rgb2hsv`. Then, with some multiplications, we modify the HSV components to alter the look of the image.
 
 ```
 HSV = rgb2hsv(outmain);  %# Convert the image to HSV space
@@ -104,12 +102,12 @@ imshow(imrgb)
 ```
 
 <p align="center">
-  <img src="https://github.com/xxratna/colourtint/blob/main/colourtint_HSV.png" />
+  <img src="https://github.com/xxratna/colourtint/blob/main/coloutint_HSV.png" width="300"/>
 </p>
 
 ## Sharpen image (optional)
 
-This is an optional step, but it gives a nice finishing touch. 
+This is an optional step, but it gives a nice finishing touch. You can sharpen your image using the function `imsharp`. You can control the amount of sharpening and the radius by specifying the 'Amount' and 'Radius' parameters.
 
 ```
 imsharp = imsharpen(imrgb,'Radius',0.4,'Amount',0.5);
@@ -117,16 +115,16 @@ imshow(imsharp)
 ```
 
 <p align="center">
-  <img src="https://github.com/xxratna/colourtint/blob/main/colourtint_sharpen.png" />
+  <img src="https://github.com/xxratna/colourtint/blob/main/colourtint_sharpen.png" width="300"/>
 </p>
 
 ## Result
 That's it, you have successfully done a colour tint on your image.
-<p align="center">
-  <img src="https://github.com/xxratna/colourtint/blob/main/timhenson_colourtint.jpg" width="300"/>
-</p>
-
-To save the image, we export it to a ".jpg" file with `imwrite()`.
+To save the image, we export it to a ".jpg" file with `imwrite`.
 ```
 imwrite(imsharp,'timhenson_colourtint.jpg');
 ```
+
+<p align="center">
+  <img src="https://github.com/xxratna/colourtint/blob/main/timhenson_colourtint.jpg" width="300"/>
+</p>
