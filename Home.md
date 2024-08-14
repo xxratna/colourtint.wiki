@@ -128,3 +128,5 @@ imwrite(imsharp,'timhenson_colourtint.jpg');
 <p align="center">
   <img src="https://github.com/xxratna/colourtint/blob/main/timhenson_colourtint.jpg" width="300"/>
 </p>
+
+Feel free to explore the code and customise it however you like!
